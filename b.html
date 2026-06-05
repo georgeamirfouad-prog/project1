@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .book {
+      width: 400px;
+      height: 40px;
+      margin: 7px;
+    }
+    button {
+      background-color: rgb(253, 178, 39);
+      border-radius: 50px;
+      margin-top: 10px;
+      padding: 5px 10px;
+      width: 130px;
+    }
+    .R {
+      margin-left: 200px;
+      margin-top: 200px;
+    }
+    @media  screen and (min-width:300px) and (max-width:768) {
+      .R {
+         display: flex; 
+      justify-content: center;
+      margin-left: 200px;
+      margin-top: 200px;
+    }
+    }
+    @media screen and (min-width:481px) and (max-width:768px) {
+      .R {
+         display: flex; 
+      justify-content: center;
+      margin-left: 200px;
+      margin-top: 200px;
+    }
+    }
+    .map {
+      margin-left: 500px;
+      margin-top: -327px;
+    }
+      @media screen and (min-width:300px) and (max-width:480px) {
+     .map {
+       display: flex; 
+      justify-content: center;
+      margin-left: 500px;
+      margin-top: -327px;
+    }
+    }
+    @media screen and (min-width:481px) and (max-width:768px) {
+    .map {
+       display: flex; 
+      justify-content: center;
+      margin-left: 500px;
+      margin-top: -327px;
+    }
+    }
+    .D {
+      margin-top: 150px;
+      background-color: rgb(41, 39, 39);
+      width: 100%;
+      height: 650px;
+    }
+      @media screen and (min-width:300px) and (max-width:480px) {
+      .D {
+         display: flex; 
+      justify-content: center;
+      margin-top: 150px;
+      background-color: rgb(41, 39, 39);
+      width: 100%;
+      height: 650px;
+    }
+    }
+    @media screen and (min-width:481px) and (max-width:768px) {
+      .D {
+         display: flex; 
+      justify-content: center;
+      margin-top: 150px;
+      background-color: rgb(41, 39, 39);
+      width: 100%;
+      height: 650px;
+    }
+    }
+    .M {
+      margin-top: 70px;
+      margin-left: 200px;
+    }
+    .Z {
+      width: 440px;
+      margin-left: 700px;
+      margin-top: -380px;
+    }
+    .Z1 {
+      margin-left: 75px;
+    }
+    .button2 {
+      background-color: rgb(253, 178, 39);
+      border-radius: 50px;
+      margin-top: 10px;
+      padding: 5px 10px;
+      width: 130px;
+      margin-left: 100px;
+    }
+    .image22 {
+      background-color: rgb(41, 39, 39);
+      border-radius: 10px;
+      width: 500px;
+      height: 250px;
+      margin-left: 150px;
+      margin-top: 100px;
+    }
+      @media screen and (min-width:300px) and (max-width:480px) {
+       .image22 {
+      background-color: rgb(41, 39, 39);
+      border-radius: 10px;
+      width: 500px;
+      height: 250px;
+      margin-left: 150px;
+      margin-top: 100px;
+    }
+    }
+    @media screen and (min-width:481px) and (max-width:768px) {
+       .image22 {
+      background-color: rgb(41, 39, 39);
+      border-radius: 10px;
+      width: 500px;
+      height: 250px;
+      margin-left: 150px;
+      margin-top: 100px;
+    }
+    }
+    .image3 {
+      margin-top: 10px;
+      margin-left: 200px;
+      outline: 1px solid rgb(253, 178, 39);
+      border-radius: 50px;
+      width: 80px;
+      height: 80px;
+    }
+    .img3 {
+      margin-left: 160px;
+      margin-top: 30px;
+    }
+    .img31 {
+      margin-left: 200px;
+    }
+    .c {
+      background-color: rgb(41, 39, 39);
+      border-radius: 10px;
+      width: 500px;
+      height: 250px;
+      margin-left: 700px;
+      margin-top: -272px;
+    }
+    @media  screen and (min-width:300px) and (max-width:480px) {
+      .c {
+      background-color: rgb(41, 39, 39);
+      border-radius: 10px;
+      width: 500px;
+      height: 250px;
+      margin-left: 700px;
+      margin-top: -272px;
+    }
+    }
+    @media screen and (min-width:481px) and (max-width:768px) {
+      .c {
+      background-color: rgb(41, 39, 39);
+      border-radius: 10px;
+      width: 500px;
+      height: 250px;
+      margin-left: 700px;
+      margin-top: -272px;
+    }
+    }
+    .img4 {
+      margin-left: 170px;
+      margin-top: 30px;
+    }
+    .img41 {
+      margin-left: 200px;
+    }
+    .image4 {
+      margin-top: 10px;
+      margin-left: 200px;
+      outline: 1px solid rgb(253, 178, 39);
+      border-radius: 50px;
+      width: 80px;
+      height: 80px;
+    }
+    .text1 {
+      margin-top: 100px;
+      margin-left: 500px;
+    }
+    .parent {
+      background-color: rgb(41, 39, 39);
+      width: 100%;
+      height: 280px;
+      margin-top: 50px;
+    }
+    @media screen and (min-width:300px) and (max-width:480px) {
+      .parent {
+      background-color: rgb(41, 39, 39);
+      width: 100%;
+      height: 280px;
+      margin-top: 50px;
+    }
+    }
+    @media screen and (min-width:481px) and (max-width:768px) {
+       .parent {
+      background-color: rgb(41, 39, 39);
+      width: 100%;
+      height: 280px;
+      margin-top: 50px;
+    }
+    }
+    .child1 {
+      margin-left: 200px;
+    }
+    .child12 {
+      margin-left: 30px;
+    }
+    .child2{
+      margin-left: 650px;
+      margin-top: -140px;
+    }
+     @media screen and (min-width:300px) and (max-width:480px) {
+       .child2{
+      margin-left: 1050px;
+      margin-top: -140px;
+    }
+    }
+    @media screen and (min-width:481px) and (max-width:768px) {
+       .child2{
+      margin-left: 1050px;
+      margin-top: -140px;
+    }
+    }
+    .child13{
+      margin-left: 20px;
+    }
+    .child21{
+      width: 340px;
+      margin-left: -150px;
+    }
+    .child3{
+      margin-left: 1050px;
+      margin-top: -140px;
+    }
+    @media screen and (min-width:300px) and (max-width:480px) {
+       .child3{
+      margin-left: 1050px;
+      margin-top: -140px;
+    }
+    }
+    @media screen and (min-width:481px) and (max-width:768px) {
+       .child3{
+      margin-left: 1050px;
+      margin-top: -140px;
+    }
+    }
+    .pe{
+      margin-left: 30px;
+    }
+    .p2{
+      margin-left: 120px;
+    }
+      @media screen and (min-width:300px) and (max-width:480px) {
+      .p2 {
+      margin-left: 120px;
+    }
+    }
+    @media screen and (min-width:481px) and (max-width:768px) {
+       .p2 {
+      margin-left: 120px;
+    }
+    }
+    .child4{
+      margin-left: 500px;
+    }
+     @media screen and (min-width:300px) and (max-width:480px) {
+        .child4 {
+      margin-left: 500px;
+    }
+    }
+    @media screen and (min-width:481px) and (max-width:768px) {
+       .child4 {
+
+      margin-left: 500px;
+    }
+    }
+    .p3{
+      margin-left: 50px;
+    }
+    .t{
+      margin-left: 650px;
+    }
+       @media screen and (min-width:300px) and (max-width:480px) {
+        .t {
+        margin-left: 100px;
+    }
+    }
+    @media screen and (min-width:481px) and (max-width:768px) {
+       .t {
+       margin-left: 100px;
+    }
+    }
+    .parent2{
+      display: flex;
+      justify-content: center;
+    }
+    @media screen and (min-width:300px) and (max-width:480px) {
+      .parent2{
+      display: flex; 
+      flex-direction: column;
+      justify-content: center;
+    }
+    }
+    @media screen and (min-width:481px) and (max-width:768px) {
+      .parent2{
+      display: flex; 
+      flex-direction: column;
+      justify-content: center;  
+    }
+    }
+    .Menu1{
+      background-color: rgb(41, 39, 39);
+      width: 350px;
+      height: 450px;
+      border-radius: 10px;
+    }
+    .Menu12{
+      background-color: gray;
+      width: 350px;
+      height: 200px;
+    }
+    .Menu2{
+      background-color: rgb(41, 39, 39);
+      width: 350px;
+      height: 450px;
+      border-radius: 10px;
+      margin-left: 50px;
+    }
+    .Menu21{
+      background-color: gray;
+      width: 350px;
+      height: 200px;
+    }
+    .Menu3{
+      background-color: rgb(41, 39, 39);
+      width: 350px;
+      height: 450px;
+      border-radius: 10px;
+      margin-left: 50px;
+    }
+    .Menu31{
+      background-color: gray;
+      width: 350px;
+      height: 200px;
+    }
+    .parent3{
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+    }
+      @media screen and (min-width:300px) and (max-width:480px){
+       .parent3{
+      display: flex; 
+      flex-direction: column;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    }
+    @media screen and (min-width:481) and (max-width:786) {
+       .parent3{
+      display: flex; 
+      flex-direction: column;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    }
+    .Menu4{
+      background-color: rgb(41, 39, 39);
+      width: 350px;
+      height: 450px;
+      border-radius: 10px;
+    }
+    .Menu41{
+      background-color: gray;
+      width: 350px;
+      height: 200px;
+    }
+    .Menu5{
+      background-color: rgb(41, 39, 39);
+      width: 350px;
+      height: 450px;
+      border-radius: 10px;
+      margin-left: 50px;
+    }
+    .Menu51{
+      background-color: gray;
+      width: 350px;
+      height: 200px;
+    }
+    .Menu6{
+      background-color: rgb(41, 39, 39);
+      width: 350px;
+      height: 450px;
+      border-radius: 10px;
+      margin-left: 50px;
+    }
+    .Menu61{
+      background-color: gray;
+      width: 350px;
+      height: 200px;
+    }
+    .parent4{
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+    }
+      @media screen and (min-width:300px) and (max-width:480px){
+       .parent4{
+      display: flex; 
+      flex-direction: column;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    }
+    @media screen and (min-width:481) and (max-width:786) {
+       .parent4{
+      display: flex; 
+      flex-direction: column;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    }
+    .Menu7{
+      background-color: rgb(41, 39, 39);
+      width: 350px;
+      height: 450px;
+      border-radius: 10px;
+    }
+    .Menu71{
+      background-color: gray;
+      width: 350px;
+      height: 200px;
+    }
+    .Menu8{
+      background-color: rgb(41, 39, 39);
+      width: 350px;
+      height: 450px;
+      border-radius: 10px;
+      margin-left: 50px;
+    }
+    .Menu81{
+      background-color: gray;
+      width: 350px;
+      height: 200px;
+    }
+    .Menu9{
+      background-color: rgb(41, 39, 39);
+      width: 350px;
+      height: 450px;
+      border-radius: 10px;
+      margin-left: 50px;
+    }
+    .Menu91{
+      background-color: gray;
+      width: 350px;
+      height: 200px;
+    }
+    .Menu123{
+      margin-left: 100px;
+      margin-top: 40px;
+    }
+    .Menu212{
+      margin-left: 100px;
+      margin-top: 40px;
+    }
+    .Menu312{
+      margin-left: 100px;
+      margin-top: 40px;
+    }
+    .Menu412{
+      margin-left: 100px;
+      margin-top: 40px;
+    }
+    .Menu512{
+      margin-left: 100px;
+      margin-top: 40px;
+    }
+    .Menu612{
+      margin-left: 100px;
+      margin-top: 40px;
+    }
+    .Menu712{
+      margin-left: 100px;
+      margin-top: 40px;
+    }
+    .Menu812{
+      margin-left: 100px;
+      margin-top: 40px;
+    }
+    .Menu912{
+      margin-left: 100px;
+      margin-top: 40px;
+    }
+    .font{
+      margin-top: 50px;
+      margin-left: 20px;
+    }
+    .button3{
+      background-color: rgb(253, 178, 39);
+      border-radius: 50px;
+      width: 20px;
+      margin-left: 300px;
+      margin-top: -20px;
+    }
+    div.image{
+      width: 100%;
+      margin: 3% 2%;
+      position: relative;
+    }
+    @media screen and (min-width:300px) and (max-width:480px){
+       div.image{
+      display: flex;
+      justify-content: center;
+      width: 100%;
+      margin: 3% 2%;
+      position: relative;
+    }
+    }
+    @media screen and (min-width:481) and (max-width:786) {
+       div.image{
+      display: flex;
+      justify-content: center;
+      width: 100%;
+      margin: 3% 2%;
+      position: relative;
+    }
+    }
+    .s{
+      position: absolute;
+      top: 300px;
+      left: 110px;
+    }
+    .se{
+      position: absolute;
+      top: 350px;
+      left: 110px;
+      width: 450px;
+    }
+    .button4 {
+      position: absolute;
+      top: 430px;
+      left: 10px;
+      background-color: rgb(253, 178, 39);
+      border-radius: 50px;
+      margin-top: 10px;
+      padding: 5px 10px;
+      width: 75px;
+      margin-left: 100px;
+    }
+    .A{
+      background-color: rgb(41, 39, 39);
+      width: 340px;
+      height: 150px;
+      margin-left: 330px;
+      border-radius: 5px;
+    }
+     @media screen and (min-width:300px) and (max-width:480px) {
+       .A{
+      display: flex; 
+      flex-direction: column;
+      justify-content: center; 
+      background-color: rgb(41, 39, 39);
+      width: 340px;
+      height: 150px;
+      margin-left: 330px;
+      border-radius: 5px;
+    }
+    }
+    @media screen and (min-width:481px) and (max-width:768px) {
+      .A{
+      display: flex; 
+      flex-direction: column;
+      justify-content: center;
+      background-color: rgb(41, 39, 39);
+      width: 340px;
+      height: 150px;
+      margin-left: 330px;
+      border-radius: 5px;
+    }
+    }
+    .A1{
+      border: 20px;
+      outline: 5px solid rgb(253, 178, 39);
+      border-radius: 75px;
+      margin-left: 20px;
+      margin-top: 10px;
+    }
+    .A2{
+      margin-left: 170px;
+      margin-top: -120px;
+    }
+    .A3{
+      margin-left: 170px;
+      margin-top: -15px;
+    }
+    .button5{
+      background-color: rgb(253, 178, 39);
+      border-radius: 50px;
+      width: 88px;
+      margin-top: -5px;
+      margin-left: 160px;
+    }
+    .B{
+      background-color: rgb(41, 39, 39);
+      width: 340px;
+      height: 150px;
+      margin-left: 730px;
+      margin-top: -150px;
+      border-radius: 5px;
+    }
+     @media screen and (min-width:300px) and (max-width:480px) {
+      .B{
+      display: flex; 
+      flex-direction: column;
+      justify-content: center;
+      background-color: rgb(41, 39, 39);
+      width: 340px;
+      height: 150px;
+      margin-left: 730px;
+      margin-top: -150px;
+      border-radius: 5px;
+    }
+    }
+    @media screen and (min-width:481px) and (max-width:768px) {
+     .B{
+      display: flex; 
+      flex-direction: column;
+      justify-content: center;
+      background-color: rgb(41, 39, 39);
+      width: 340px;
+      height: 150px;
+      margin-left: 730px;
+      margin-top: -150px;
+      border-radius: 5px;
+    }
+    }
+    .B1{
+      border: 20px;
+      outline: 5px solid rgb(253, 178, 39);
+      border-radius: 75px;
+      margin-left: 20px;
+      margin-top: 10px;
+    }
+    .B2{
+      margin-left: 170px;
+      margin-top: -120px;
+    }
+    .B3{
+      margin-left: 170px;
+      margin-top: -15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="image">
+  <img src="hero-bg.jpg" width="1440px" height="750px">
+  <h1 class="s"><font color="snow">Enjoy Your Meal</font></h1>
+  <p class="se"><font color="snow">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ullam omnis incidunt adipisci cupiditate consequuntur dolores, eveniet doloribus quaerat. Temporibus neque quis asperiores, officiis illo vero accusantium magnam soluta reiciendis perferendis!</font></p>
+  <a class="button4">Order Now </a>
+  </div>
+  <div class="A">
+  <img class="A1" src="o1.jpg" width="130px" height="130px">
+  <h4 class="A2"><font color="snow">Tasty Thursdays</font></h4>
+  <h2 class="A3"><font color="snow"> 20% off </font></h2>
+  <button class="button5">Order Now</button>
+  </div>
+  <div class="B">
+  <img class="B1" src="o2.jpg" width="130px" height="130px">
+  <h4 class="B2"><font color="snow">Pizza Days </font></h4>
+  <h2 class="B3"><font color="snow">15% off </font></h2>
+  <button class="button5">Order Now</button>
+  </div>
+  <h2 class="t">Our Menu</h2>
+  <div class="parent2">
+  <div class="Menu1">
+  <div class="Menu12">
+  <img class="Menu123" src="f1.png" width="120px" height="120px">
+  </div>
+  <h1><font color="snow">Delicious Pizza</font></h1> 
+  <p><font color="snow">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, mangnam voluptatem repellendus sed eaque</font></p>
+  <h5 class="font"><font color="snow">$20</font></h5>
+  <button class="button3">
+  <font color="snow">🛒</font>
+  </button>
+  </div> 
+  <div class="Menu2">
+  <div class="Menu21">
+  <img class="Menu212" src="f2.png" width="120px" height="120px">
+  </div> 
+  <h1><font color="snow">Delicious Burger</font></h1> 
+  <p><font color="snow">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, mangnam voluptatem repellendus sed eaque</font></p>
+  <h5 class="font"><font color="snow">$15</font></h5> 
+  <button class="button3">
+  <font color="snow">🛒</font>
+  </button>
+  </div>
+  <div class="Menu3">
+  <div class="Menu31">
+  <img class="Menu312" src="f3.png" width="120px" height="120px">
+  </div> 
+  <h1><font color="snow">Delicious Pizza</font></h1> 
+  <p><font color="snow">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, mangnam voluptatem repellendus sed eaque</font></p>
+  <h5 class="font"><font color="snow">$17</font></h5>
+  <button class="button3">
+  <font color="snow">🛒</font>
+  </button>
+  </div>
+  </div>
+  <div class="parent3">
+  <div class="Menu4">
+  <div class="Menu41">
+  <img class="Menu412" src="f4.png" width="120px" height="120px">
+  </div>
+  <h1><font color="snow">Delicious Pasta</font></h1> 
+  <p><font color="snow">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, mangnam voluptatem repellendus sed eaque</font></p>
+  <h5 class="font"><font color="snow">$18</font></h5>
+  <button class="button3">
+  <font color="snow">🛒</font>
+  </button>
+  </div>
+  <div class="Menu5">
+  <div class="Menu51">
+  <img class="Menu512" src="f5.png" width="120px" height="120px">
+  </div>
+  <h1><font color="snow">French Fries</font></h1> 
+  <p><font color="snow">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, mangnam voluptatem repellendus sed eaque</font></p>
+  <h5 class="font"><font color="snow">$10</font></h5>
+  <button class="button3">
+  <font color="snow">🛒</font>
+  </button>
+  </div>
+  <div class="Menu6">
+  <div class="Menu61">
+  <img class="Menu612" src="f6.png" width="120px" height="120px">
+  </div>
+  <h1><font color="snow">Delicious Pizza</font></h1> 
+  <p><font color="snow">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, mangnam voluptatem repellendus sed eaque</font></p>
+  <h5 class="font"><font color="snow">$15</font></h5>
+  <button class="button3">
+  <font color="snow">🛒</font>
+  </button>
+  </div>
+  </div>
+  <div class="parent4">
+  <div class="Menu7">
+  <div class="Menu71">
+  <img class="Menu712" src="f7.png" width="120px" height="120px">
+  </div>
+  <h1><font color="snow">Tasty Burger</font></h1> 
+  <p><font color="snow">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, mangnam voluptatem repellendus sed eaque</font></p>
+  <h5 class="font"><font color="snow">$12</font></h5>
+  <button class="button3">
+  <font color="snow">🛒</font>
+  </button>
+  </div>
+  <div class="Menu8">
+  <div class="Menu81">
+  <img class="Menu812" src="f8.png" width="120px" height="120px">
+  </div> 
+  <h1><font color="snow">Tasty Burger</font></h1> 
+  <p><font color="snow">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, mangnam voluptatem repellendus sed eaque</font></p>
+  <h5 class="font"><font color="snow">$14</font></h5>
+  <button class="button3">
+  <font color="snow">🛒</font>
+  </button>
+  </div>
+  <div class="Menu9">
+  <div class="Menu91">
+  <img class="Menu912" src="f9.png" width="120px" height="120px">
+  </div> 
+  <h1><font color="snow">Delicious Pasta</font></h1> 
+  <p><font color="snow">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, mangnam voluptatem repellendus sed eaque</font></p>
+  <h5 class="font"><font color="snow">$10</font></h5>
+  <button class="button3">
+  <font color="snow">🛒</font>
+  </button>
+  </div>
+  </div>
+  <div class="D">
+    <img class="M" src="about-img.png" width="400px" height="550px">
+    <div class="Z">
+      <h1 class="Z1">
+        <font color="snow">We Are Feane</font>
+      </h1>
+      <h5>
+        <font color="snow">There are many variations of passages of Lorem ipsum dolor sit, amet consectetur adipisicing
+          elit. Nam quod earum numquam officia, labore asperiores facilis quae perferendis quidem laudantium assumenda
+          corrupti, nesciunt iusto! Doloribus officia suscipit necessitatibus beatae voluptate middle of text.</font>
+      </h5>
+      <button class="button2">
+        <font color="snow">Read More </font>
+      </button>
+    </div>
+  </div>
+  <div class="R">
+    <h1>Book A Table</h1>
+    <div>
+      <input class="book" type="text" id="name" required placeholder="Your Name">
+      <br>
+      <input class="book" type="password" id="password" required placeholder="Phone Number">
+      <br>
+      <input class="book" type="email" id="email" required placeholder="Your Email">
+      <br>
+      <input class="book" type="number" id="number" required placeholder="How many persons?">
+      <br>
+      <input class="book" type="date">
+      <br>
+      <button class="button1">
+        <font color="snow"> BOOK NOW </font>
+      </button>
+      <div class="map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d3601.636382663737!2d28.98123312408098!3d25.48381447810262!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2seg!4v1779434380817!5m2!1sen!2seg"
+          width="560" height="330" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+  <h1 class="text1">What Says Our Customers</h1>
+  <div class="image22">
+    <h5>
+      <font color="snow">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius, voluptatum labore! Natus,
+        voluptas. Aperiam non quasi blanditiis adipisci. Aperiam.</font>
+    </h5>
+    <h2 class="img3">
+      <font color="snow"> Moana Michell </font>
+    </h2>
+    <h5 class="img31">
+      <font color="gray"> magna aliqua </font>
+    </h5>
+    <img class="image3" src="client1.jpg">
+  </div>
+  <div class="c">
+    <h5>
+      <font color="snow">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius, voluptatum labore! Natus,
+        voluptas. Aperiam non quasi blanditiis adipisci. Aperiam.</font>
+    </h5>
+    <h2 class="img4">
+      <font color="snow"> Mike Hamell </font>
+    </h2>
+    <h5 class="img41">
+      <font color="gray"> magna aliqua </font>
+    </h5>
+    <img class="image4" src="client2.jpg">
+  </div>
+  <div class="parent">
+    <div class="child1">
+       <h3 class="child13">
+        <font color="snow"> Contact Us </font>
+      </h3>
+      <p class="child12">
+        <font color="snow">location</font>
+      </p>
+      <p>
+        <font color="snow">call +011234567890</font>
+      </p>
+      <p>
+        <font color="snow">demo@gmail.com</font>
+      </p>
+    </div>
+    <div class="child2">
+      <h3><font color="snow">Feane</font></h3>
+      <p class="child21"><font color="snow">Necessary,making this the first true generator on the Internet.It uses a dictionary of over 200 Latin words, combined with</font></p>
+    <img>
+    <br>
+    </div>
+    <div class="child3">
+      <h3><font color="snow">Opening Hours</font></h3>
+      <p class="pe"><font color="snow">Everyday</font></p>
+      <p class="pa"><font color="snow">10:00 Am-10:00Pm</font></p>
+      <img>
+    </div>
+    <div class="p2">
+      <p><font color="gray">________________________________________________________________________________________________________________________________________________</font></p>
+    </div>
+    <div class="child4">
+      <p><font color="snow">&copy2025 All Rights Reserved By Free Html Templates</font></p>
+      <p class="p3"><font color="snow">&copyDistributed By ThemeWagon</font></p>
+    </div>
+  </div>
+</body>
+</html>
